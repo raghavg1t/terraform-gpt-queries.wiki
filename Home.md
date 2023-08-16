@@ -1,4 +1,5 @@
 Welcome to the terraform-gpt-queries wiki!
+
 terraform {
   backend "s3" {
     bucket = "euran-terraform-statefile"
