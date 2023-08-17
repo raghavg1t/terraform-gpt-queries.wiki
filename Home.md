@@ -251,3 +251,5 @@ For example, a main.tf file might contain your main resource definitions, a vari
 
 Keep in mind that while the .tf extension is common for Terraform configuration files, Terraform also supports other extensions like .tfvars for variable files, .tfstate for state files, and .tf.json for JSON-based configuration files.
 
+
+
